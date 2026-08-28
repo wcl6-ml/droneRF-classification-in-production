@@ -2,7 +2,7 @@
 
 An edge-deployable RF drone classifier, served behind a REST API and packaged as a reproducible, cross-platform container. This built to demonstrate MLOps/deployment engineering, not model accuracy. The dataset is from [here](https://github.com/Al-Sad/DroneRF).
 
-**Project Focus:** This project prioritizes **production-serving engineering**: a DVC-tracked reproducible pipeline, a serving architecture with a hard boundary between edge-deployable and other code, and cross-platform (amd64/arm64) container builds..
+**Project Focus:** This project prioritizes **production-serving engineering**: a DVC-tracked reproducible pipeline, a serving architecture with a hard boundary between edge-deployable and other code, and cross-platform (amd64/arm64) container builds.
 
 No physical SDR hardware is available for this project; a simulated sensor client replays real recordings from the dataset, window by window, the way a real edge device would consume one.
 
