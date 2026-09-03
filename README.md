@@ -42,9 +42,8 @@ and the archive stays self-describing without a separate lookup table.
 
 **`recording_id`** (`{bui}_{file_idx}_{seg_within_file}`) is the key field:
 it links the H-band and L-band segments that came from the *same physical
-capture window*. It exists for two reasons:
-- **Band fusion** — join H/L segments on `recording_id` for experiments that use both bands together.
-- **Leak-free splitting** — segments from the same recording are temporally adjacent and highly correlated, so splitting by segment instead of by recording would let near-duplicate windows leak across train/val/test and inflate the reported metrics.
+capture window*. It exists for **Band fusion** - join H/L segments on `recording_id` for experiments that use both bands together.
+
 
 `fs_hz` is stored per segment (not just globally) because H-band and L-band
 captures use the same sampling rates (40 MHz), just keeps this in case.
